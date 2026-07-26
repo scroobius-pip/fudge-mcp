@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.scroobius-pip/fudge",
+  "title": "Fudge",
+  "description": "Build websites that look designed, not generated. Fudge gives AI real websites to study.",
+  "repository": {
+    "url": "https://github.com/scroobius-pip/fudge-mcp",
+    "source": "github"
+  },
+  "version": "2.0.0",
+  "websiteUrl": "https://design.withfudge.com",
+  "icons": [
+    {
+      "src": "https://design.withfudge.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.withfudge.com/mcp"
+    }
+  ]
+}

@@ -10,6 +10,9 @@ Add the remote server to Claude Code:
 claude mcp add --transport http fudge https://api.withfudge.com/mcp
 ```
 
+Or add the checked-in `.mcp.json` configuration to a Claude Code project and
+start Claude Code from that project.
+
 The server uses OAuth. When Claude Code opens the authorization page, sign in at [design.withfudge.com](https://design.withfudge.com) and approve access.
 
 ## Links

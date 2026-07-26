@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fudge": {
+      "type": "http",
+      "url": "https://api.withfudge.com/mcp"
+    }
+  }
+}

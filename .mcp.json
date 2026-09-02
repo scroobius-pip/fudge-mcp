@@ -2,7 +2,8 @@
   "mcpServers": {
     "fudge": {
       "type": "http",
-      "url": "https://api.withfudge.com/mcp"
+      "url": "https://api.withfudge.com/mcp",
+      "note": "Fudge's hosted MCP server for searching and inspecting captured website references. Authentication is handled through OAuth; account and plan limits apply."
     }
   }
 }

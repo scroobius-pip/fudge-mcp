@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "fudge",
+  "name": "Fudge",
+  "version": "1.0.0",
+  "description": "Gives your coding agents Fudge's library of real website pages, with the fonts, colours and layout measured on each, and your saved Fudge collections. Sign in with your Fudge account on first use.",
+  "author": {
+    "name": "Fudge",
+    "url": "https://withfudge.com"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/scroobius-pip/fudge-mcp",
+  "homepage": "https://withfudge.com",
+  "icon": "assets/icon.png",
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "fudge",
+        "url": "https://api.withfudge.com/mcp"
+      }
+    ]
+  }
+}

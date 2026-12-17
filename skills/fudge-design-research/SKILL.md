@@ -1,6 +1,6 @@
 ---
 name: fudge-design-research
-description: Use Fudge when a user asks Grok Build to find website references, inspect how a captured website is designed, identify fonts or colors, compare design directions, review a website with examples, or apply captured design evidence while coding.
+description: Use Fudge when a user asks to find website references, inspect how a captured website is designed, identify fonts or colors, compare design directions, review a website with examples, or apply captured design evidence while coding.
 ---
 
 # Fudge Design Research

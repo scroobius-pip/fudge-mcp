@@ -1,8 +1,8 @@
-# Fudge Plugin for Grok Build and Orca
+# Fudge Plugin for Grok Build, Orca and Gemini CLI
 
 Fudge gives AI coding tools website references they can search and inspect while building. It captures the details behind each website, including typography, colors, layout, components, spacing, borders, shadows, gradients, media, and page context.
 
-This plugin connects Grok Build and Orca to Fudge's hosted MCP server and includes guidance for using captured website evidence in design research, critique, and implementation.
+This plugin connects Grok Build, Orca and Gemini CLI to Fudge's hosted MCP server and includes guidance for using captured website evidence in design research, critique, and implementation.
 
 ## Installation
 
@@ -10,7 +10,13 @@ In Grok Build, open `/plugin`, search for **Fudge**, and install the plugin.
 
 In Orca, open the plugin browser, search for **Fudge**, and install it. Orca lists it from this repository's `orca-plugin.json`, which adds the same hosted MCP server.
 
-On first connection, Grok or Orca opens Fudge's authorization flow in the browser. Sign in at [design.withfudge.com](https://design.withfudge.com) and approve access. No API key or local credential file is required.
+In Gemini CLI, run:
+
+```sh
+gemini extensions install https://github.com/scroobius-pip/fudge-mcp
+```
+
+On first connection, Grok, Orca or Gemini CLI opens Fudge's authorization flow in the browser. Sign in at [design.withfudge.com](https://design.withfudge.com) and approve access. No API key or local credential file is required.
 
 ## What you can ask
 

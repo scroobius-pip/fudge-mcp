@@ -4,7 +4,7 @@
   "execution": "declarative",
   "id": "fudge",
   "name": "Fudge",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Gives your coding agents Fudge's library of real website pages, with the fonts, colours and layout measured on each, and your saved Fudge collections. Sign in with your Fudge account on first use.",
   "author": {
     "name": "Fudge",

@@ -1,6 +1,6 @@
 {
   "name": "fudge",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search website references and inspect their typography, colors, layout, components, and design tokens through Fudge's hosted MCP server.",
   "author": {
     "name": "Fudge",
